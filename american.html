@@ -8,6 +8,9 @@
   <meta property="og:title" content="Harish Kumar &amp; Jaswanthi Priya — Wedding Invitation" />
   <meta property="og:description" content="Join us on Saturday, December 12, 2026 at 3:27 PM CST. Tap to open your invitation and RSVP." />
   <meta property="og:image" content="american-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="american-preview.jpg" />
@@ -42,38 +45,46 @@
       50% { box-shadow: 0 0 24px 5px rgba(197, 160, 89, 0.25); }
     }
 
-    /* Side-Fold Textured Paper Envelope with Organic Gold Wax Seal */
-    .gate-scene { perspective: 1600px; }
+    /* Classic Luxury Wedding Invitation Envelope */
+    .gate-scene { perspective: 1800px; }
     .env-card-shell {
       transform-style: preserve-3d;
-      background: linear-gradient(145deg, #f5f2ec 0%, #ebe6dc 100%);
+      background: #f5f2eb;
+      transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.45s;
     }
-    .env-right-flap {
-      transform-origin: right center;
+    .gate-open .env-card-shell {
+      transform: translateY(24px) scale(1.03);
+    }
+    .env-top-flap {
+      transform-origin: top center;
       transform-style: preserve-3d;
-      transition: transform 1.05s cubic-bezier(0.35, 0, 0.2, 1), opacity 0.6s ease 0.45s;
+      transition: transform 1.05s cubic-bezier(0.32, 0.04, 0.18, 1) 0.12s, opacity 0.55s ease 0.7s;
       z-index: 30;
     }
-    .gate-open .env-right-flap {
-      transform: rotateY(168deg);
+    .gate-open .env-top-flap {
+      transform: rotateX(175deg);
       opacity: 0;
     }
     .env-inner-card {
-      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.3s, opacity 0.55s ease 0.25s;
+      transition: transform 1.15s cubic-bezier(0.22, 1, 0.36, 1) 0.38s, opacity 0.55s ease 0.3s, box-shadow 0.9s ease 0.38s;
       opacity: 0;
-      transform: scale(0.95);
+      transform: translateY(16px) scale(0.94);
+      z-index: 25;
     }
     .gate-open .env-inner-card {
       opacity: 1;
-      transform: scale(1);
+      transform: translateY(-95px) scale(1.06);
+      box-shadow: 0 30px 65px -15px rgba(7, 43, 45, 0.32);
+    }
+    .gate-seal-wrap {
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease;
     }
     .gate-open .gate-seal-wrap {
-      transform: scale(0.75);
+      transform: translate(-50%, -50%) scale(1.22);
       opacity: 0;
-      transition: transform 0.3s ease, opacity 0.3s ease;
     }
-    .envelope-overlay-fade { transition: opacity 0.75s ease, visibility 0.75s ease; }
-    .envelope-overlay-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    .envelope-overlay-fade { transform-origin: left center; transform-style: preserve-3d; box-shadow: 20px 0 60px rgba(42, 28, 12, 0.28); transition: transform 1.55s cubic-bezier(0.22, 0.61, 0.36, 1), opacity 1.0s ease 0.55s, visibility 1.6s ease; }
+    .envelope-overlay-hidden { transform: perspective(2600px) rotateY(-88deg); opacity: 0; visibility: hidden; pointer-events: none; }
 
     /* 3D Parallax Card Tilt */
     .parallax-3d {
@@ -105,61 +116,57 @@
 
   <!-- Side-Fold Textured Paper Envelope Overlay -->
   <div id="envelopeOverlay" class="fixed inset-0 z-50 bg-[#ebe7df] flex flex-col items-center justify-center p-4 envelope-overlay-fade">
-    <div class="gate-scene relative z-10 w-full max-w-[340px]">
-      <div id="envelopeWrapper" class="env-card-shell relative w-full h-[520px] sm:h-[560px] rounded-[28px] shadow-[0_25px_60px_-15px_rgba(0,0,0,0.22)] border border-[#d8d2c5] overflow-hidden cursor-pointer select-none">
+    <div class="gate-scene relative z-10 w-full max-w-[460px]">
+      <div id="envelopeWrapper" class="env-card-shell relative w-full h-[310px] sm:h-[330px] rounded-xl shadow-[0_24px_55px_-14px_rgba(0,0,0,0.28)] border border-[#d6cfc2] cursor-pointer select-none">
 
-        <!-- Inner Revealed Card Preview -->
-        <div class="env-inner-card absolute inset-4 rounded-2xl bg-[#faf8f4] border border-[#c8a454]/45 p-6 text-center flex flex-col items-center justify-center shadow-inner z-10">
+        <!-- Inner Invitation Card Gliding Out -->
+        <div class="env-inner-card absolute left-4 right-4 top-3 bottom-3 rounded-lg bg-[#faf8f4] border border-[#c8a454]/65 p-5 text-center flex flex-col items-center justify-center shadow-lg">
           <p class="text-[10px] uppercase tracking-[0.26em] text-[#9f7c30] font-semibold">Together With Their Families</p>
-          <h2 class="font-serif-display text-3xl font-bold text-[#182c26] mt-2 leading-tight">Harish Kumar<br/><span class="font-script text-2xl text-[#c8a454]">&amp;</span><br/>Jaswanthi Priya</h2>
-          <div class="w-12 h-px bg-[#c8a454]/60 my-3"></div>
-          <p class="text-xs font-medium text-[#3b5c49]">Saturday, December 12, 2026</p>
-          <p class="text-[11px] text-[#5c6b66] mt-0.5">3:27 PM CST · Dallas–Fort Worth</p>
+          <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#182c26] mt-1 leading-tight">Harish &amp; Jaswanthi</h2>
+          <div class="w-10 h-px bg-[#c8a454]/60 my-2"></div>
+          <p class="text-xs font-medium text-[#3b5c49]">Saturday, December 12, 2026 · 3:27 PM CST</p>
+          <p class="text-[11px] text-[#5c6b66] mt-0.5">Atithi Venue · Plano, TX</p>
         </div>
 
-        <!-- Base Left Overlapping Paper Flaps -->
-        <svg viewBox="0 0 340 560" preserveAspectRatio="none" class="absolute inset-0 w-full h-full z-20 pointer-events-none">
+        <!-- Clean Envelope Body & Bottom Pocket -->
+        <svg viewBox="0 0 400 285" preserveAspectRatio="none" class="absolute inset-0 w-full h-full z-20 rounded-xl pointer-events-none">
           <defs>
-            <linearGradient id="paperBase" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#f6f4ef"/>
-              <stop offset="100%" stop-color="#e8e4db"/>
+            <linearGradient id="envBack" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#e9e2d4"/>
+              <stop offset="100%" stop-color="#f5f2eb"/>
             </linearGradient>
-            <linearGradient id="paperFlapTop" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#f8f6f2"/>
-              <stop offset="100%" stop-color="#ece8df"/>
+            <linearGradient id="envPocket" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#f7f5f0"/>
+              <stop offset="100%" stop-color="#ece7dc"/>
             </linearGradient>
-            <filter id="flapShadow" x="-15%" y="-15%" width="130%" height="130%">
-              <feDropShadow dx="-4" dy="4" stdDeviation="7" flood-color="#000000" flood-opacity="0.14"/>
-            </filter>
-            <filter id="leftShadow" x="-15%" y="-15%" width="130%" height="130%">
-              <feDropShadow dx="2" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.09"/>
+            <filter id="envShadow" x="-10%" y="-10%" width="120%" height="125%">
+              <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.12"/>
             </filter>
           </defs>
-          <!-- Background Paper -->
-          <rect width="340" height="560" fill="url(#paperBase)"/>
-          <!-- Bottom-Left Diagonal Fold -->
-          <polygon points="0,330 340,560 0,560" fill="#eeebe4" filter="url(#leftShadow)"/>
-          <!-- Top-Left Diagonal Fold -->
-          <polygon points="0,45 340,290 0,340" fill="url(#paperFlapTop)" filter="url(#leftShadow)"/>
+          <!-- Envelope Interior -->
+          <rect width="400" height="285" rx="12" fill="url(#envBack)"/>
+          <!-- Subtle Gold Liner Trim -->
+          <rect x="6" y="6" width="388" height="273" rx="8" fill="none" stroke="#c8a454" stroke-width="0.8" opacity="0.22"/>
+          <!-- Clean Side & Bottom Pocket -->
+          <path d="M0,16 L200,164 L400,16 L400,285 L0,285 Z" fill="url(#envPocket)" stroke="#ddd6c8" stroke-width="1"/>
         </svg>
 
-        <!-- Right-Side Diagonal Flap (Opens in 3D) -->
-        <div class="env-right-flap absolute inset-0 pointer-events-none">
-          <svg viewBox="0 0 340 560" preserveAspectRatio="none" class="w-full h-full">
+        <!-- Clean Classic Top Envelope Flap -->
+        <div class="env-top-flap absolute top-0 left-0 right-0 h-[192px] pointer-events-none">
+          <svg viewBox="0 0 400 175" preserveAspectRatio="none" class="w-full h-full">
             <defs>
-              <linearGradient id="rightFlapGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+              <linearGradient id="topFlapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                 <stop offset="0%" stop-color="#faf9f6"/>
-                <stop offset="55%" stop-color="#f1eee7"/>
-                <stop offset="100%" stop-color="#e7e3da"/>
+                <stop offset="100%" stop-color="#efebe2"/>
               </linearGradient>
             </defs>
-            <path d="M340,0 L340,560 L300,560 L122,272 Q108,250 122,228 L295,0 Z" fill="url(#rightFlapGrad)" filter="url(#flapShadow)"/>
+            <path d="M0,12 Q0,0 12,0 L388,0 Q400,0 400,12 L400,16 L218,156 Q200,170 182,156 L0,16 Z" fill="url(#topFlapGrad)" stroke="#d8d1c3" stroke-width="1.2" filter="url(#envShadow)"/>
           </svg>
         </div>
 
         <!-- Organic Metallic Gold Wax Seal (H | J) -->
-        <div class="gate-seal-wrap absolute left-[33%] top-[44.5%] -translate-x-1/2 -translate-y-1/2 z-40 pointer-events-none">
-          <button id="waxSealBtn" type="button" aria-label="Open wedding invitation" class="pointer-events-auto relative w-[92px] h-[92px] flex items-center justify-center hover:scale-105 active:scale-95 transition drop-shadow-[0_8px_14px_rgba(0,0,0,0.28)]">
+        <div class="gate-seal-wrap absolute left-1/2 top-[54%] -translate-x-1/2 -translate-y-1/2 z-40 pointer-events-none">
+          <button id="waxSealBtn" type="button" aria-label="Open wedding invitation" class="pointer-events-auto relative w-[84px] h-[84px] flex items-center justify-center hover:scale-105 active:scale-95 transition drop-shadow-[0_8px_14px_rgba(0,0,0,0.28)]">
             <svg viewBox="0 0 120 120" class="w-full h-full">
               <defs>
                 <radialGradient id="waxGoldOuter" cx="35%" cy="30%" r="70%">
@@ -174,12 +181,9 @@
                   <stop offset="100%" stop-color="#9c7a2c"/>
                 </radialGradient>
               </defs>
-              <!-- Organic Wavy Wax Rim -->
               <path d="M60,8 C72,6 81,14 91,17 C101,20 107,30 110,41 C113,52 109,62 111,73 C113,84 103,95 93,101 C83,107 73,113 61,111 C49,109 39,113 29,106 C19,99 13,89 10,77 C7,65 11,55 10,43 C9,31 19,22 29,16 C39,10 48,10 60,8 Z" fill="url(#waxGoldOuter)"/>
-              <!-- Inner Pressed Stamp Circle -->
               <circle cx="60" cy="60" r="35" fill="url(#waxGoldInner)" stroke="#8e6d22" stroke-width="1.4" opacity="0.95"/>
               <circle cx="60" cy="60" r="32" fill="none" stroke="#f8ecc2" stroke-width="0.7" opacity="0.6"/>
-              <!-- Crisp Serif Monogram H | J -->
               <text x="60" y="67" text-anchor="middle" fill="#1c1914" font-family="Cormorant Garamond, Georgia, serif" font-size="25" font-weight="600" letter-spacing="1">H|J</text>
             </svg>
           </button>
@@ -188,7 +192,7 @@
       </div>
     </div>
 
-    <div class="relative z-10 mt-5 text-center">
+    <div class="relative z-10 mt-6 text-center">
       <button id="openEnvelopeTextBtn" type="button" class="text-xs uppercase tracking-[0.22em] text-[#5c564b] hover:text-[#182c26] font-medium transition">
         Tap seal to open invitation
       </button>
@@ -258,7 +262,7 @@
         <div class="bg-gradient-to-t from-[#162621] via-[#162621]/85 to-transparent px-5 py-4 sm:px-8 sm:py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[#faf8f5]">
           <div class="text-center sm:text-left">
             <p class="text-xs uppercase tracking-[0.2em] text-[#e7d3a3]">Save the Date</p>
-            <p class="text-sm sm:text-base font-medium text-white">Dec 12, 2026 · 3:27 PM CST · Dallas–Fort Worth, TX</p>
+            <p class="text-sm sm:text-base font-medium text-white">Dec 12, 2026 · 3:27 PM CST · Atithi Venue · Plano, TX</p>
           </div>
           <div class="flex flex-wrap items-center justify-center gap-2.5">
             <a href="#rsvp" class="btn-gold-glow inline-flex items-center gap-1.5 px-5 py-2 rounded-full bg-[#c5a059] text-[#162621] font-semibold text-sm hover:bg-[#d8b673] transition">
@@ -372,9 +376,7 @@
               <i data-lucide="building-2" class="w-4 h-4 text-[#c5a059] mt-0.5 shrink-0"></i>
               <div>
                 <dt class="font-semibold text-[#1f2926]">Location</dt>
-                <dd id="venueDisplayText" class="text-[#4f5d58]">
-                  Dallas–Fort Worth Area, Texas <span class="italic text-[#c5a059]">(Exact venue &amp; address to be announced)</span>
-                </dd>
+                <dd id="venueDisplayText" class="text-[#4a5b5c]">Atithi Venue, 9060 Independence Pkwy, Plano, TX 75025</dd>
               </div>
             </div>
             <div class="flex items-start gap-2.5">
@@ -390,9 +392,9 @@
                 <dt class="font-semibold text-[#182626] mb-1.5">Google Maps</dt>
                 <dd class="space-y-2">
                   <div class="rounded-xl overflow-hidden border border-[#c8a454]/40 h-36 bg-[#f2ece1]">
-                    <iframe id="venueMapFrame" title="Wedding Venue Google Map" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Dallas-Fort%20Worth%2C%20TX&t=&z=11&ie=UTF8&iwloc=&output=embed"></iframe>
+                    <iframe id="venueMapFrame" title="Wedding Venue Google Map" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Atithi+Venue%2C+9060+Independence+Pkwy%2C+Plano%2C+TX+75025&t=&z=11&ie=UTF8&iwloc=&output=embed"></iframe>
                   </div>
-                  <a id="venueMapLink" href="https://www.google.com/maps/search/?api=1&query=Dallas-Fort+Worth%2C+TX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0a3638] hover:underline">
+                  <a id="venueMapLink" href="https://www.google.com/maps/search/?api=1&query=Atithi+Venue%2C+9060+Independence+Pkwy%2C+Plano%2C+TX+75025" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0a3638] hover:underline">
                     <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
                     Open Directions in Google Maps
                   </a>
@@ -633,7 +635,7 @@
 
       let rsvps = [];
       let latestSubmission = null;
-      let venueText = 'Dallas–Fort Worth Area, Texas (Exact venue & address to be announced)';
+      let venueText = 'Atithi Venue, 9060 Independence Pkwy, Plano, TX 75025';
       let petalsAnimId = null;
 
       // Soft Acoustic Piano Arpeggio (Web Audio API)
@@ -698,7 +700,7 @@
           if (typeof confetti === 'function') {
             confetti({ particleCount: 65, spread: 75, origin: { y: 0.45 }, colors: ['#c5a059', '#f2eee8', '#1e332c'] });
           }
-        }, 1050);
+        }, 1450);
       }
 
       document.getElementById('waxSealBtn').addEventListener('click', (e) => { e.stopPropagation(); openEnvelope(); });
