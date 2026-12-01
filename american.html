@@ -6,7 +6,7 @@
   <title>Harish &amp; Jaswanthi — Wedding Invitation</title>
   <link rel="icon" type="image/jpeg" href="american-preview.jpg" />
   <meta property="og:title" content="Harish Kumar &amp; Jaswanthi Priya — Wedding Invitation" />
-  <meta property="og:description" content="Join us on Saturday, December 12, 2026 — Lunch at 1:00 PM CST & Marriage Ceremony at 3:27 PM CST. Tap to open your invitation and RSVP." />
+  <meta property="og:description" content="Join us on Saturday, December 12, 2026 — Lunch at 1:00 PM CST & Marriage Ceremony at 2:30 PM CST. Tap to open your invitation and RSVP." />
   <meta property="og:image" content="https://contact4harish.github.io/Harish-JaswanthiPriyaWedding/american-preview.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
@@ -399,7 +399,7 @@
         <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
           <span class="text-[11px] uppercase tracking-[0.2em] text-[#9f7c30] font-semibold">Save the Date</span>
           <span class="font-serif-display text-2xl font-bold text-[#072b2d] mt-1">Dec 12, 2026</span>
-          <span class="text-xs text-[#4a5b5c]">Saturday · 3:27 PM CST</span>
+          <span class="text-xs text-[#4a5b5c]">Saturday · 2:30 PM CST</span>
         </div>
         <!-- Glittery Heart Scratch Canvas -->
         <canvas id="scratchHeartCanvas" width="220" height="200" class="relative z-10 w-full h-full cursor-pointer touch-none"></canvas>
@@ -447,7 +447,7 @@
 
     <div class="bg-white rounded-3xl p-6 sm:p-8 editorial-card parallax-3d mb-8">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <!-- Left Column: Schedule & Details (1:00 PM Lunch & 3:27 PM Marriage Ceremony) -->
+        <!-- Left Column: Schedule & Details (1:00 PM Lunch & 2:30 PM Marriage Ceremony) -->
         <div class="flex flex-col justify-between">
           <div>
             <div class="flex items-center gap-3 mb-4">
@@ -471,7 +471,7 @@
               <div class="flex items-start gap-2.5">
                 <i data-lucide="clock" class="w-4 h-4 text-[#c5a059] mt-0.5 shrink-0"></i>
                 <div>
-                  <dt class="font-semibold text-[#1f2926]">Marriage Ceremony: 3:27 PM CST</dt>
+                  <dt class="font-semibold text-[#1f2926]">Marriage Ceremony: 2:30 PM CST</dt>
                   <dd class="text-[#4f5d58]">Wedding vows, sacred traditions, and joyful blessings uniting Harish &amp; Jaswanthi.</dd>
                 </div>
               </div>
@@ -535,7 +535,7 @@
         </p>
       </div>
       <div class="bg-[#1e332c] text-[#faf8f5] rounded-2xl p-5 editorial-card parallax-3d text-center">
-        <div class="text-xs font-semibold uppercase tracking-wider text-[#e7d3a3]">3:27 PM CST</div>
+        <div class="text-xs font-semibold uppercase tracking-wider text-[#e7d3a3]">2:30 PM CST</div>
         <h3 class="font-serif-display text-xl font-semibold text-[#e7d3a3] mt-1">Marriage Ceremony</h3>
         <p class="text-xs text-[#faf8f5]/85 mt-1.5 leading-relaxed">
           Exchange of vows and traditional blessings uniting Harish &amp; Jaswanthi.
@@ -738,7 +738,7 @@
       const SHEET_URL_KEY = 'hj_wedding_sheet_url_2026';
       const DEFAULT_SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbyl2r_g1rkmF2xIUBiVwd7sFvUArlPI2GYLxq8JU61tTAoAFcjzdQkX5Is5qvcNz86vww/exec';
       let sheetWebAppUrl = DEFAULT_SHEET_WEBAPP_URL;
-      const CEREMONY_ISO = '2026-12-12T15:27:00-06:00';
+      const CEREMONY_ISO = '2026-12-12T14:30:00-06:00';
 
       let rsvps = [];
       let latestSubmission = null;
@@ -999,7 +999,7 @@
 
         if (attendance === 'Joyfully Accepts') {
           document.getElementById('confirmHeading').textContent = `We Can't Wait to Celebrate With You, ${name}!`;
-          document.getElementById('confirmSummary').textContent = `Your RSVP for ${guests} guest(s) (${dietary}) has been recorded for Saturday, December 12, 2026 at 3:27 PM CST.`;
+          document.getElementById('confirmSummary').textContent = `Your RSVP for ${guests} guest(s) (${dietary}) has been recorded for Saturday, December 12, 2026 at 2:30 PM CST.`;
           if (typeof confetti === 'function') {
             confetti({ particleCount: 80, spread: 70, origin: { y: 0.7 }, colors: ['#c5a059', '#1e332c', '#faf8f5'] });
           }
@@ -1018,7 +1018,7 @@
 
       document.getElementById('copyRsvpReceiptBtn').addEventListener('click', () => {
         if (!latestSubmission) return;
-        const msg = `Wedding RSVP for Harish Kumar & Jaswanthi Priya (Dec 12, 2026 · 3:27 PM CST):\nName: ${latestSubmission.name}\nStatus: ${latestSubmission.attendance}\nGuests: ${latestSubmission.guests}\nDietary: ${latestSubmission.dietary}${latestSubmission.notes ? '\nNote: ' + latestSubmission.notes : ''}`;
+        const msg = `Wedding RSVP for Harish Kumar & Jaswanthi Priya (Dec 12, 2026 · 2:30 PM CST):\nName: ${latestSubmission.name}\nStatus: ${latestSubmission.attendance}\nGuests: ${latestSubmission.guests}\nDietary: ${latestSubmission.dietary}${latestSubmission.notes ? '\nNote: ' + latestSubmission.notes : ''}`;
         copyText(msg, 'RSVP message copied! Paste it to text or email the couple.');
       });
 
@@ -1028,7 +1028,7 @@
           'UID:harish-jaswanthi-wedding-20261212@wedding', 'DTSTAMP:20261125T000000Z',
           'DTSTART:20261212T190000Z', 'DTEND:20261212T230000Z',
           'SUMMARY:Harish Kumar & Jaswanthi Priya Wedding (Lunch & Ceremony)',
-          'DESCRIPTION:Guest Arrival & Celebratory Lunch starts at 1:00 PM CST. Marriage Ceremony at 3:27 PM CST. Contact Harish: +1 (620) 719-0443.',
+          'DESCRIPTION:Guest Arrival & Celebratory Lunch starts at 1:00 PM CST. Marriage Ceremony at 2:30 PM CST. Contact Harish: +1 (620) 719-0443.',
           `LOCATION:${venueText.replace(/,/g, '\\,')}`, 'END:VEVENT', 'END:VCALENDAR'
         ].join('\r\n');
         const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });

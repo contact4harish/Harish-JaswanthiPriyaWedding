@@ -6,11 +6,11 @@
   <title>Harish Kumar &amp; Jaswanthi Priya — Wedding Invitation</title>
   <link rel="icon" type="image/jpeg" href="preview.jpg" />
   <meta property="og:title" content="Harish Kumar &amp; Jaswanthi Priya — Wedding Invitation" />
-  <meta property="og:description" content="Join us on Saturday, December 12, 2026 — Lunch at 1:00 PM CST &amp; Muhurtham at 3:27 PM CST. Tap to open your invitation and RSVP." />
+  <meta property="og:description" content="Join us on Saturday, December 12, 2026 — Lunch at 1:00 PM CST &amp; Muhurtham at 2:30 PM CST. Tap to open your invitation and RSVP." />
   <meta property="og:image" content="https://contact4harish.github.io/Harish-JaswanthiPriyaWedding/preview.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="549" />
-  <meta property="og:image:height" content="1000" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://contact4harish.github.io/Harish-JaswanthiPriyaWedding/" />
   <meta property="og:image:secure_url" content="https://contact4harish.github.io/Harish-JaswanthiPriyaWedding/preview.jpg" />
@@ -185,12 +185,12 @@
       100% { transform: translate(-126px, -146px) scale(1); }
     }
     @keyframes groomSwayCenter {
-      0%, 100% { transform: translate(126px, -146px) scale(1); }
-      50%      { transform: translate(126px, -150px) scale(1); }
+      0%, 100% { transform: translate(var(--cx, 126px), -146px) scale(1); }
+      50%      { transform: translate(var(--cx, 126px), -150px) scale(1); }
     }
     @keyframes brideSwayCenter {
-      0%, 100% { transform: translate(-126px, -146px) scale(1); }
-      50%      { transform: translate(-126px, -150px) scale(1); }
+      0%, 100% { transform: translate(var(--cx, -126px), -146px) scale(1); }
+      50%      { transform: translate(var(--cx, -126px), -150px) scale(1); }
     }
     .couple-pulling { animation: couplePullTug 1.6s cubic-bezier(0.45, 0, 0.55, 1) forwards; }
     .groom-jump { animation: groomJumpCorner 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
@@ -667,7 +667,6 @@
       <img src="assets/9E63D3B1-225F-4F1B-ADD6-F323C6333A2D.png" alt="" aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full object-cover opacity-55 select-none" style="filter: brightness(1.07);" />
       <div class="pointer-events-none absolute inset-0 bg-[#fffdf8]/50"></div>
       <div class="relative z-10">
-      <p class="text-[11px] uppercase tracking-[0.25em] text-[#9f7c30] font-semibold mb-3">Royal Wedding Scroll</p>
 
       <div class="relative max-w-md mx-auto">
         <!-- Ornate Turned Brass & Lacquer Top Scroll Rod with Finial Knobs -->
@@ -695,7 +694,7 @@
             <div class="flex items-center justify-center gap-4 text-xs uppercase tracking-widest text-[#f2e4c2]/90 pt-2 border-t border-[#c8a454]/40">
               <span>Lunch 1:00 PM</span>
               <span class="text-lg font-serif-display font-bold text-white">Dec 12, 2026</span>
-              <span>Muhurtham 3:27 PM</span>
+              <span>Muhurtham 2:30 PM</span>
             </div>
             <p class="text-[11px] text-[#f2e4c2]/85 pt-1">Atithi Venue · 9060 Independence Pkwy, Plano, TX 75025</p>
           </div>
@@ -795,7 +794,7 @@
       <img src="assets/9E63D3B1-225F-4F1B-ADD6-F323C6333A2D.png" alt="" aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full object-cover opacity-55 select-none" style="filter: brightness(1.07);" />
       <div class="pointer-events-none absolute inset-0 bg-[#fffdf8]/50"></div>
       <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-8">
-        <!-- Left Column: Date, 1:00 PM Lunch, 3:27 PM Muhurtham & Talambralu, Attire & Calendar -->
+        <!-- Left Column: Date, 1:00 PM Lunch, 2:30 PM Muhurtham & Talambralu, Attire & Calendar -->
         <div class="flex flex-col justify-between">
           <div>
             <div class="flex items-center gap-3 mb-4">
@@ -819,7 +818,7 @@
               <div class="flex items-start gap-2.5">
                 <i data-lucide="flame" class="w-4 h-4 text-[#b86b77] mt-0.5 shrink-0"></i>
                 <div>
-                  <dt class="font-semibold text-[#182626]">Muhurtham &amp; Talambralu: 3:27 PM CST</dt>
+                  <dt class="font-semibold text-[#182626]">Muhurtham &amp; Talambralu: 2:30 PM CST</dt>
                   <dd class="text-[#4a5b5c]">Sacred Vedic vows, <em>Jeelakarra Bellam</em>, <em>Mangalya Dharanam</em>, and joyful <em>Talambralu</em> blessings uniting Harish &amp; Jaswanthi.</dd>
                 </div>
               </div>
@@ -1063,7 +1062,7 @@
       const SHEET_URL_KEY = 'hj_wedding_sheet_url_2026';
       const DEFAULT_SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbyl2r_g1rkmF2xIUBiVwd7sFvUArlPI2GYLxq8JU61tTAoAFcjzdQkX5Is5qvcNz86vww/exec';
       let sheetWebAppUrl = DEFAULT_SHEET_WEBAPP_URL;
-      const MUHURTHAM_ISO = '2026-12-12T15:27:00-06:00';
+      const MUHURTHAM_ISO = '2026-12-12T14:30:00-06:00';
 
       let rsvps = [];
       let latestSubmission = null;
@@ -1104,6 +1103,18 @@
       document.getElementById('toggleMusicBtn').addEventListener('click', () => {
         if (musicPlaying) { stopMusic(); showToast('Carnatic wedding music paused'); }
         else { startMusic(); showToast('Playing Carnatic marriage music'); }
+      });
+
+      // Stop music when user leaves screen, tab, or window on phone or laptop
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden && musicPlaying) stopMusic();
+      });
+      window.addEventListener('pagehide', () => {
+        if (musicPlaying) stopMusic();
+      });
+      window.addEventListener('blur', () => {
+        if (document.activeElement && document.activeElement.tagName === 'IFRAME') return;
+        if (musicPlaying) stopMusic();
       });
 
       // Continuous Traditional Indian Flower Animation (Hibiscus, Marigold, Mums, Jasmine, Lotus & Rose)
@@ -1413,13 +1424,21 @@
               setTimeout(() => {
                 groom.className = 'flex flex-col items-center';
                 bride.className = 'flex flex-col items-center';
+                const wrapW = handWrap.clientWidth || 320;
+                const gW = groom.offsetWidth || 36;
+                const bW = bride.offsetWidth || 34;
+                const innerGap = Math.max(40, (wrapW - 16) - gW - bW);
+                const targetDist = Math.max(36, innerGap / 2 + 4);
+                const startDist = 10;
+                groom.style.setProperty('--cx', `${targetDist.toFixed(1)}px`);
+                bride.style.setProperty('--cx', `${(-targetDist).toFixed(1)}px`);
                 const walkDuration = 2150;
                 const steps = 4;
                 const t0 = performance.now();
                 function stepFrame(now) {
                   const u = Math.min(1, (now - t0) / walkDuration);
                   const ease = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
-                  const dist = 10 + ease * 116;
+                  const dist = startDist + ease * (targetDist - startDist);
                   const phase = u * steps * Math.PI;
                   const lift = 5.5 * Math.abs(Math.sin(phase));
                   const sway = 1.5 * Math.sin(phase);
@@ -1572,7 +1591,7 @@
 
         if (attendance === 'Joyfully Accepts') {
           document.getElementById('confirmHeading').textContent = `We Can't Wait to Celebrate With You, ${name}!`;
-          document.getElementById('confirmSummary').textContent = `Your RSVP for ${guests} guest(s) (${dietary}) has been recorded for Saturday, December 12, 2026 at 3:27 PM CST.`;
+          document.getElementById('confirmSummary').textContent = `Your RSVP for ${guests} guest(s) (${dietary}) has been recorded for Saturday, December 12, 2026 at 2:30 PM CST.`;
           launchFlowerShower();
         } else {
           document.getElementById('confirmHeading').textContent = `Thank You for Letting Us Know, ${name}`;
@@ -1589,7 +1608,7 @@
 
       document.getElementById('copyRsvpReceiptBtn').addEventListener('click', () => {
         if (!latestSubmission) return;
-        const msg = `Wedding RSVP for Harish Kumar & Jaswanthi Priya (Dec 12, 2026 · 3:27 PM CST):\nName: ${latestSubmission.name}\nStatus: ${latestSubmission.attendance}\nGuests: ${latestSubmission.guests}\nDietary: ${latestSubmission.dietary}${latestSubmission.notes ? '\nNote: ' + latestSubmission.notes : ''}`;
+        const msg = `Wedding RSVP for Harish Kumar & Jaswanthi Priya (Dec 12, 2026 · 2:30 PM CST):\nName: ${latestSubmission.name}\nStatus: ${latestSubmission.attendance}\nGuests: ${latestSubmission.guests}\nDietary: ${latestSubmission.dietary}${latestSubmission.notes ? '\nNote: ' + latestSubmission.notes : ''}`;
         copyText(msg, 'RSVP message copied! Paste it to text or email the couple.');
       });
 
@@ -1599,7 +1618,7 @@
           'UID:harish-jaswanthi-wedding-20261212@wedding', 'DTSTAMP:20261125T000000Z',
           'DTSTART:20261212T190000Z', 'DTEND:20261212T230000Z',
           'SUMMARY:Harish Kumar & Jaswanthi Priya Wedding (Lunch & Muhurtham)',
-          'DESCRIPTION:Guest Arrival & Celebratory Lunch starts at 1:00 PM CST. Auspicious Muhurtham & Talambralu at 3:27 PM CST. Contact Harish: +1 (620) 719-0443.',
+          'DESCRIPTION:Guest Arrival & Celebratory Lunch starts at 1:00 PM CST. Auspicious Muhurtham & Talambralu at 2:30 PM CST. Contact Harish: +1 (620) 719-0443.',
           `LOCATION:${venueText.replace(/,/g, '\\,')}`, 'END:VEVENT', 'END:VCALENDAR'
         ].join('\r\n');
         const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
